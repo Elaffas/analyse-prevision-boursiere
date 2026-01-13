@@ -17,3 +17,13 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+
+
+# Environnements virtuels
+.venv/
+venv/
+
+
+
+
